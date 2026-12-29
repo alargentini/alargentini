@@ -1,16 +1,23 @@
-## Hi there 👋
+# محمد هشام فتحي — Mohamed Hisham Fathy
 
-<!--
-**alargentini/alargentini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**شركة الأرجنتيني** — أبني مواقع ومتاجر أونلاين عربية (RTL) للمحلات، في السويس ومصر.
 
-Here are some ideas to get you started:
+I build Arabic-first (RTL) websites and online stores for local shops in Suez, Egypt. Hand-coded, mobile-first, fast, and simple enough for a shop owner to run on their own.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## أعمال حيّة / Live work
+
+- الموقع الرسمي — [alargentini.pages.dev](https://alargentini.pages.dev)
+- متجر «حتة» (ديمو متجر كامل) — [hetta-demo.pages.dev](https://hetta-demo.pages.dev)
+- «جي إيه ستوري» (ديمو متجر) — [gastoree.surge.sh](https://gastoree.surge.sh)
+
+## اللي بعمله
+
+- مواقع تعريفية للمحلات (صفحة واحدة، عربي، موبايل أولًا)
+- متاجر أونلاين بلوحة تحكم عربية: منتجات، أسعار، مقاسات، طلبات
+- ربط الطلب بواتساب المحل + أكواد خصم + تقارير بسيطة
+- تحسين الظهور على جوجل (بيانات منظمة، خريطة موقع، صفحات سريعة)
+
+## التواصل
+
+- واتساب / تليفون: **01115108787**
+- الموقع: https://alargentini.pages.dev
