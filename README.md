@@ -21,3 +21,9 @@ I build Arabic-first (RTL) websites and online stores for local shops in Suez, E
 
 - واتساب / تليفون: **01115108787**
 - الموقع: https://alargentini.pages.dev
+
+## الشهادات / Certificates
+
+**132 شهادة معتمدة من 13 منصة** — Google (Skillshop · Cloud · Workspace)، Cisco، AWS، Microsoft، Semrush، HubSpot، Salesforce، Kaggle، HackerRank.
+
+كل شهادة ليها لينك تحقق على منصتها — [صفحة الشهادات كاملة](https://alargentini.pages.dev/certificates)
